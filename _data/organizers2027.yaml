@@ -1,0 +1,72 @@
+- name: "Kenneth Holstein"
+  bio: "Assistant Professor at EPFL. His research explores how we might design AI systems to augment, protect, and bring out the best of human cognition in real-world decision-making, design, and collaboration contexts. Ken has co-organized several workshops on related topics at ACM CHI, CSCW, and FAccT."
+  image: "assets/images/ken_holstein.jpg"
+
+- name: "Jiayin Zhi"
+  bio: "PhD student at the University of Chicago. Her research studies how AI changes people’s thinking, learning, and judgment, and how to identify, measure, respond to, and design for these changes. She has co-founded and co-organized several workshops at ACM CSCW"
+  image: "assets/images/jiayin_zhi.jpg"
+
+- name: "Tim Zindulka"
+  bio: "PhD student at the University of Bayreuth, Germany. His research examines AI-assisted writing as a form of thinking, focusing on the impact of interaction design on cognitive load, adaptable writing/thinking environments, and memory gaps around human- and AI-generated content"
+  image: "assets/images/tim_zindulka.jpg"
+
+- name: "Janet Johnson"
+  bio: "Lecturer at the University of Canterbury and is affiliated with the University of Michigan. Her research explores how AI and extended reality (XR) can be leveraged to support complex teamwork, with a focus on balancing computational augmentation with human agency in group settings. Janet has co-organized multiple workshops including the CSCW 2025 workshop on designing GenAI for groupwork"
+  image: "assets/images/janet_johnson.jpg"
+
+- name: "Rifat Mehreen Amin"
+  bio: "doctoral researcher at LMU Munich, Germany. Her research interests lie in the design of human-AI interaction, particularly interfaces for generative systems. She investigates how explicit, non-linear representations of interaction, such as branching, composition, and visualization, can improve users’ ability to explore, understand, and control generative workflows. She has co-organized the CURE 2026 workshop at ACM IUI"
+  image: "assets/images/rifat_mehreen_amin.jpg"
+
+- name: "Carlos Rafael Catalan"
+  bio: "researcher at Samsung R&D Institute Philippines. He earned his Masters in Computer Science from Georgia Institute of Technology. His research focuses on designing AI coding agents that support software engineers’ task efficiency while maintaining their cognitive agency"
+  image: "assets/images/carlos_rafael_catalan.jpg"
+
+- name: "Peter Dalsgaard"
+  bio: "Full Professor and director of the Centre for Digital Creativity at Aarhus University. He explores digital technologies from a human-centered perspective with a focus on how humans use technology to think and create in new ways. His research combines studies of real-life use of digital systems in creative processes, experiments with new technology prototypes, and theory development to understand the role and nature of tools in creative processes"
+  image: "assets/images/peter_dalsgaard.jpg"
+
+- name: "Maximilian Eder"
+  bio: "Doctoral researcher at TUM, investigating how AI shapes human behaviour and society. His current work explores how sycophancy and personalisation in language models influence people’s beliefs and trust"
+  image: "assets/images/maximilian_eder.jpg"
+
+- name: "Nick von Felten"
+  bio: "Psychologist and doctoral researcher at the University of St. Gallen, Switzerland. His current work investigates the psychological effects of AI across the interaction lifecycle, spanning ambient exposure, anticipation, active use, and long-term effects, with the goal of designing AI tools calibrated to human cognitive tendencies"
+  image: "assets/images/nick_von_felten.jpg"
+
+- name: "Patricia Kahr"
+  bio: "Postdoctoral researcher at the University of Zurich. Her research examines long-term human-AI interactions for appropriate reliance, spanning individual and group decision-making as well as AI’s societal impact. Her work aims to foster HCI that prevents complacency, preserves agency, and supports responsible judgment. Patricia has co-organized workshops at ACM CHI and IUI"
+  image: "assets/images/patricia_kahr.jpg"
+
+- name: "Gonzalo Ramos"
+  bio: "Researcher at Centre National de la Recherche Scientifique (CNRS) working at the intersection of HCI, Design, and AI to protect and augment people’s agencies and capabilities. He is a graduate of the University of Toronto’s DGP lab, as well as the Universidad de Buenos Aires. He was a Principal Researcher at Microsoft Research in Redmond and part of the Tools for Thought team at Microsoft Research Cambridge"
+  image: "assets/images/gonzalo_ramos.jpg"
+
+- name: "Leon Reicherts"
+  bio: " postdoctoral researcher at the University of St. Gallen. He was previously part of the Tools for Thought group at Microsoft Research. His research is concerned with how (Gen) AI tools affect and augment human cognition – particularly decision-making and learning – and how they can be best designed to support it"
+  image: "assets/images/leon_reicherts.jpg"
+
+- name: "Sean Rintel"
+  bio: " Senior Principal Research Manager at Microsoft Research where he co-leads the Tools for Thought project. His research is currently focused on AI collaboration and intentional meetings"
+  image: "assets/images/sean_rintel.jpg"
+
+- name: "Advait Sarkar"
+  bio: "Researcher at Microsoft, and lecturer at the University of Cambridge and University College London. He studies the effects of GenAI on knowledge work, productivity, and creativity. He leads a research agenda aimed at enhancing critical thinking with GenAI in Microsoft’s Tools for Thought group. His article “AI Should Challenge, Not Obey” was the cover story in the October 2024 issue of Communications of the ACM."
+  image: "assets/images/advait_sarkar.jpg"
+
+- name: "Lev Tankelevitch"
+  bio: "Researcher at Microsoft Research within the Tools for Thought group. His research uses metacognition as a lens to augment intentionality and human-AI interaction in collaborative knowledge work. He has a background in behavioural science and in cognitive neuroscience"
+  image: "assets/images/lev_tankelevitch.jpg"
+
+
+- name: "Tony Zhang"
+  bio: "Postdoctoral researcher at TU Munich. He is currently researching how educational generative AI tools can be built for learner curiosity and active engagement rather than passive consumption. Previously, he researched how AI-based decision support tools can support users while actively engaging them in their decision-making task"
+  image: "assets/images/tony_zhang.jpg"
+
+
+
+
+
+
+
+
