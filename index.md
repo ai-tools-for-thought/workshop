@@ -11,7 +11,8 @@ _AI Tools for Evolving Thinking in Evolving Environments_
 <!-- TODO 2027: date and city -->
 **Date TBD, City TBD**
 
-Please note that this is an **invitation-only** workshop, as the format relies on the submissions and preparation of the invited participants. Therefore, we are unable to accept participants without accepted submissions.
+Please note that **authors of accepted submissions will be given priority in terms of attendance in this workshop**. However, all CHI 2027 attendants are allowed to attend the workshop as long as the venue capacity allows it. Thank you for your understanding on this matter.
+
 
 <div class="banner">
     <img src="{{ '/assets/images/banner2.png' | relative_url }}" alt="Workshop Banner" class="hero-image" />
@@ -119,21 +120,17 @@ Submissions can take diverse forms, including but not limited to:
 1. **Workshop paper**: 
    - Prepare your article according to the ACM article template with 'sigconf' style (\documentclass\[sigconf,screen\] {acmart}), or ACM primary article template if using Microsoft Word (Word template instructions). For details, see: [https://www.acm.org/publications/authors/submissions](https://www.acm.org/publications/authors/submissions)
    - **Please stand by for the details of the submission form.**
-   <!-- - Upload the PDF and the source files of your workshop paper (LaTeX source or Word document) via the submission form. -->
+   - Upload the PDF and the source files of your workshop paper (LaTeX source or Word document) via the [submission form](https://forms.fillout.com/t/do5qCTVV4Lus) .
  
-2. **"Contact Card"**: 
-   - **Please stand by for detailed instructions and the template for the Miro contact card.**
-   <!-- 
+2. **"Miro Contact Card"**: 
    
    - Make sure you have a Miro account (you can create one for free).
    - Open the Miro board template.
    - Make sure that you are logged into your Miro account.
    - Create a copy of the Miro board template by following the instructions on the board. (Note that you won't be able to create a duplicate if you aren't logged into your Miro account.)
    - Once you have created a duplicate in your own account, fill out your copy of the template.
-   - We created this [sample Miro board](https://miro.com/app/board/uXjVGVr1ixg=/?share_link_id=906043387845) to give you an idea of how a 'mini poster' could look like upon submission.
-   - Please note that the Miro board should be mainly seen as a "scaffold" to help you reflect on your ideas (such as for a new AI tool) from different angles that are related to the workshop's goal of further operationalising TfTs. Don't worry too much if it should not be that straightforward for you to fill out all of the template elements. It is also fine if you just state why some of the elements/aspects might not be that relevant for your idea/contribution (e.g. for the type of AI tool you propose).
-   - When you are done with your mini poster, create a sharing URL and export it as a PDF. Please follow the **instructions on the Miro board** for how to do this and include both the URL and PDF in your submission. 
-   -->
+   - We created this [sample Miro board](https://miro.com/app/board/uXjVGVr1ixg=/?share_link_id=906043387845) to give you an idea of how a 'contact card' could look like upon submission.
+   - When you are done with your contact, create a sharing URL and export it as a PDF. Please follow the **instructions on the Miro template** for how to do this and include both the URL and PDF in your submission. 
  
 3. **Number of attendees**: Confirm the number of authors planning to attend (min. 1 and max. 2).
 <!-- 4. **Personal statement**: Prepare a max. 150-word personal statement for the attending author(s). -->
