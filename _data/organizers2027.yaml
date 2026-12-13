@@ -15,11 +15,11 @@
   image: "assets/images/janet_johnson.jpg"
 
 - name: "Rifat Mehreen Amin"
-  bio: "doctoral researcher at LMU Munich, Germany. Her research interests lie in the design of human-AI interaction, particularly interfaces for generative systems. She investigates how explicit, non-linear representations of interaction, such as branching, composition, and visualization, can improve users’ ability to explore, understand, and control generative workflows. She has co-organized the CURE 2026 workshop at ACM IUI"
+  bio: "Doctoral researcher at LMU Munich, Germany. Her research interests lie in the design of human-AI interaction, particularly interfaces for generative systems. She investigates how explicit, non-linear representations of interaction, such as branching, composition, and visualization, can improve users’ ability to explore, understand, and control generative workflows. She has co-organized the CURE 2026 workshop at ACM IUI"
   image: "assets/images/rifat_mehreen_amin.jpg"
 
 - name: "Carlos Rafael Catalan"
-  bio: "researcher at Samsung R&D Institute Philippines. He earned his Masters in Computer Science from Georgia Institute of Technology. His research focuses on designing AI coding agents that support software engineers’ task efficiency while maintaining their cognitive agency"
+  bio: "Researcher at Samsung R&D Institute Philippines. He earned his Masters in Computer Science from Georgia Institute of Technology. His research focuses on designing AI coding agents that support software engineers’ task efficiency while maintaining their cognitive agency"
   image: "assets/images/carlos_rafael_catalan.jpg"
 
 - name: "Peter Dalsgaard"
@@ -43,11 +43,11 @@
   image: "assets/images/gonzalo_ramos.jpg"
 
 - name: "Leon Reicherts"
-  bio: " postdoctoral researcher at the University of St. Gallen. He was previously part of the Tools for Thought group at Microsoft Research. His research is concerned with how (Gen) AI tools affect and augment human cognition – particularly decision-making and learning – and how they can be best designed to support it"
+  bio: "Postdoctoral researcher at the University of St. Gallen. He was previously part of the Tools for Thought group at Microsoft Research. His research is concerned with how (Gen) AI tools affect and augment human cognition – particularly decision-making and learning – and how they can be best designed to support it"
   image: "assets/images/leon_reicherts.jpg"
 
 - name: "Sean Rintel"
-  bio: " Senior Principal Research Manager at Microsoft Research where he co-leads the Tools for Thought project. His research is currently focused on AI collaboration and intentional meetings"
+  bio: "Senior Principal Research Manager at Microsoft Research where he co-leads the Tools for Thought project. His research is currently focused on AI collaboration and intentional meetings"
   image: "assets/images/sean_rintel.jpg"
 
 - name: "Advait Sarkar"
