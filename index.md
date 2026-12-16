@@ -4,7 +4,7 @@ title: "CHI 2027 Workshop on Tools for Thought"
 banner_image: "/assets/images/banner.png"
 ---
 
-<h1 id="home">CHI2027 Workshop on Tools for Thought<br></h1>
+<h1 id="home">CHI 2027 Workshop on Tools for Thought<br></h1>
 
 _AI Tools for Evolving Thinking in Evolving Environments_
 
@@ -95,9 +95,10 @@ generate knowledge that outlives a given technological moment?*
 <!-- Your submission should address **at least one of the three themes** above.  -->
 
  A workshop submission consists of:
-1. **Workshop paper**: Up to **4 pages (excluding references)** using the **2-column ACM format**
-2. **Miro board "contact card"**: a “contact card” in Miro that contains your contact information, photo, current
-career stage, and a brief (1 to 2 sentence) position statement that connects their paper to the theme of the workshop. This will be shared with every participant to support broader familiarisation before the workshop and to help participants keep in touch after the workshop. **The contact card will NOT be posted on the website for privacy purposes.**
+
+**Workshop paper**: Up to **4 pages (excluding references)** using the **2-column ACM format**
+<!-- 2. **Miro board "contact card"**: a “contact card” in Miro that contains your contact information, photo, current
+career stage, and a brief (1 to 2 sentence) position statement that connects their paper to the theme of the workshop. This will be shared with every participant to support broader familiarisation before the workshop and to help participants keep in touch after the workshop. **The contact card will NOT be posted on the website for privacy purposes.** -->
 
 We encourage drawing from and building upon existing theories where possible—such as from cognitive, behavioural, and educational/learning sciences.
 
@@ -122,7 +123,7 @@ Submissions can take diverse forms, including but not limited to:
    - **Please stand by for the details of the submission form.**
    - Upload the PDF and the source files of your workshop paper (LaTeX source or Word document) via the [submission form](https://forms.fillout.com/t/do5qCTVV4Lus) .
  
-2. **"Miro Contact Card"**: 
+<!-- 2. **"Miro Contact Card"**: 
    
    - Make sure you have a Miro account (you can create one for free).
    - Open the Miro board template.
@@ -131,8 +132,8 @@ Submissions can take diverse forms, including but not limited to:
    - Once you have created a duplicate in your own account, fill out your copy of the template.
    - We created this [sample Miro board](https://miro.com/app/board/uXjVGVr1ixg=/?share_link_id=906043387845) to give you an idea of how a 'contact card' could look like upon submission.
    - When you are done with your contact, create a sharing URL and export it as a PDF. Please follow the **instructions on the Miro template** for how to do this and include both the URL and PDF in your submission. 
- 
-3. **Number of attendees**: Confirm the number of authors planning to attend (min. 1 and max. 2).
+  -->
+2. **Number of attendees**: Confirm the number of authors planning to attend (min. 1 and max. 2).
 <!-- 4. **Personal statement**: Prepare a max. 150-word personal statement for the attending author(s). -->
 
 
@@ -142,12 +143,12 @@ Submissions can take diverse forms, including but not limited to:
 **Please note**: Accepted submissions will be published on the workshop website. At least one author of each accepted submission must attend the workshop (and at most two authors may attend).
 
 ## What Happens After Acceptance
-The organisers will thematically cluster the Miro board mini posters to form participant groups for collaborative work during the workshop. Before the workshop, participants will be asked to read the submissions (especially the mini posters) of their group members to enable focused and productive discussions.
+The organisers will thematically cluster the submissions to form participant groups for collaborative work during the workshop. Before the workshop, participants will be asked to read the submissions of their group members to enable focused and productive discussions.
 
 ## Workshop Format
 This will be a 180-minute workshop organised around small group work:
 
-1. **Quick pitches**: Groups among themselves present each other’s Miro board to kick-off the conversation
+1. **Quick pitches**: Groups among themselves present each other’s submission to kick-off the conversation
 2. **Collaborative work**: Groups will work on tangible outputs of their choice (e.g., new frameworks, design principles, measurement techniques, theory development, or even low-fidelity TfT prototypes in a mini-hackathon style)
 3. **Group pitches**: Each group will present their results to all participants
 

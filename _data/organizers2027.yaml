@@ -4,19 +4,19 @@
 
 - name: "Jiayin Zhi"
   bio: "PhD student at the University of Chicago. Her research studies how AI changes people’s thinking, learning, and judgment, and how to identify, measure, respond to, and design for these changes. She has co-founded and co-organized several workshops at ACM CSCW"
-  image: "assets/images/jiayin_zhi.jpg"
+  image: "assets/images/jiayin_zhi.png"
 
 - name: "Tim Zindulka"
   bio: "PhD student at the University of Bayreuth, Germany. His research examines AI-assisted writing as a form of thinking, focusing on the impact of interaction design on cognitive load, adaptable writing/thinking environments, and memory gaps around human- and AI-generated content"
-  image: "assets/images/tim_zindulka.jpg"
+  image: "assets/images/tim_zindulka.png"
 
 - name: "Janet Johnson"
   bio: "Lecturer at the University of Canterbury and is affiliated with the University of Michigan. Her research explores how AI and extended reality (XR) can be leveraged to support complex teamwork, with a focus on balancing computational augmentation with human agency in group settings. Janet has co-organized multiple workshops including the CSCW 2025 workshop on designing GenAI for groupwork"
-  image: "assets/images/janet_johnson.jpg"
+  image: "assets/images/janet_johnson.png"
 
 - name: "Rifat Mehreen Amin"
   bio: "Doctoral researcher at LMU Munich, Germany. Her research interests lie in the design of human-AI interaction, particularly interfaces for generative systems. She investigates how explicit, non-linear representations of interaction, such as branching, composition, and visualization, can improve users’ ability to explore, understand, and control generative workflows. She has co-organized the CURE 2026 workshop at ACM IUI"
-  image: "assets/images/rifat_mehreen_amin.jpg"
+  image: "assets/images/rifat_mehreen_amin.jpeg"
 
 - name: "Carlos Rafael Catalan"
   bio: "Researcher at Samsung R&D Institute Philippines. He earned his Masters in Computer Science from Georgia Institute of Technology. His research focuses on designing AI coding agents that support software engineers’ task efficiency while maintaining their cognitive agency"
@@ -36,7 +36,7 @@
 
 - name: "Patricia Kahr"
   bio: "Postdoctoral researcher at the University of Zurich. Her research examines long-term human-AI interactions for appropriate reliance, spanning individual and group decision-making as well as AI’s societal impact. Her work aims to foster HCI that prevents complacency, preserves agency, and supports responsible judgment. Patricia has co-organized workshops at ACM CHI and IUI"
-  image: "assets/images/patricia_kahr.jpg"
+  image: "assets/images/patricia_kahr.jpeg"
 
 - name: "Gonzalo Ramos"
   bio: "Researcher at Centre National de la Recherche Scientifique (CNRS) working at the intersection of HCI, Design, and AI to protect and augment people’s agencies and capabilities. He is a graduate of the University of Toronto’s DGP lab, as well as the Universidad de Buenos Aires. He was a Principal Researcher at Microsoft Research in Redmond and part of the Tools for Thought team at Microsoft Research Cambridge"
