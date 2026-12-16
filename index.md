@@ -121,7 +121,9 @@ Submissions can take diverse forms, including but not limited to:
 1. **Workshop paper**: 
    - Prepare your article according to the ACM article template with 'sigconf' style (\documentclass\[sigconf,screen\] {acmart}), or ACM primary article template if using Microsoft Word (Word template instructions). For details, see: [https://www.acm.org/publications/authors/submissions](https://www.acm.org/publications/authors/submissions)
    - **Please stand by for the details of the submission form.**
-   - Upload the PDF and the source files of your workshop paper (LaTeX source or Word document) via the [submission form](https://forms.fillout.com/t/do5qCTVV4Lus) .
+   <!-- - Upload the PDF and the source files of your workshop paper (LaTeX source or Word document) via the [submission form](https://forms.fillout.com/t/do5qCTVV4Lus). -->
+
+2. **Number of attendees**: Confirm the number of authors planning to attend (min. 1 and max. 2).
  
 <!-- 2. **"Miro Contact Card"**: 
    
@@ -133,7 +135,7 @@ Submissions can take diverse forms, including but not limited to:
    - We created this [sample Miro board](https://miro.com/app/board/uXjVGVr1ixg=/?share_link_id=906043387845) to give you an idea of how a 'contact card' could look like upon submission.
    - When you are done with your contact, create a sharing URL and export it as a PDF. Please follow the **instructions on the Miro template** for how to do this and include both the URL and PDF in your submission. 
   -->
-2. **Number of attendees**: Confirm the number of authors planning to attend (min. 1 and max. 2).
+
 <!-- 4. **Personal statement**: Prepare a max. 150-word personal statement for the attending author(s). -->
 
 
